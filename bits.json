@@ -1,0 +1,312 @@
+[
+  {
+    "abbr": "F",
+    "name": "Flat",
+    "slug": "flat",
+    "type": "Attack",
+    "gears": 12,
+    "line": "XGS",
+    "desc": "Wide flat, fast & aggressive",
+    "image": "images/flat.png"
+  },
+  {
+    "abbr": "LF",
+    "name": "Low Flat",
+    "slug": "lowflat",
+    "type": "Attack",
+    "gears": 12,
+    "line": "XGS",
+    "desc": "Lower flat, more stable",
+    "image": "images/lowflat.png"
+  },
+  {
+    "abbr": "GF",
+    "name": "Gear Flat",
+    "slug": "gearflat",
+    "type": "Attack",
+    "gears": 16,
+    "line": "Basic",
+    "desc": "Flat + 16 gears, fastest dash",
+    "image": "images/gearflat.png"
+  },
+  {
+    "abbr": "R",
+    "name": "Rush",
+    "slug": "rush",
+    "type": "Attack",
+    "gears": 12,
+    "line": "Basic",
+    "desc": "Semi-flat, fast & wild",
+    "image": "images/rush.png"
+  },
+  {
+    "abbr": "LR",
+    "name": "Low Rush",
+    "slug": "low-rush",
+    "type": "Attack",
+    "gears": 12,
+    "line": "Unique",
+    "desc": "Lower rush, grounded attack",
+    "image": "images/low-rush.png"
+  },
+  {
+    "abbr": "A",
+    "name": "Accel",
+    "slug": "accel",
+    "type": "Attack",
+    "gears": 16,
+    "line": "Unique",
+    "desc": "16 gears, explosive speed",
+    "image": "images/accel.png"
+  },
+  {
+    "abbr": "N",
+    "name": "Needle",
+    "slug": "needle",
+    "type": "Defense",
+    "gears": 12,
+    "line": "XGS",
+    "desc": "Sharp tip, holds center",
+    "image": "images/needle.png"
+  },
+  {
+    "abbr": "HN",
+    "name": "High Needle",
+    "slug": "highneedle",
+    "type": "Defense",
+    "gears": 12,
+    "line": "XGS",
+    "desc": "Tall needle, higher center",
+    "image": "images/highneedle.png"
+  },
+  {
+    "abbr": "GN",
+    "name": "Gear Needle",
+    "slug": "gearneedle",
+    "type": "Defense",
+    "gears": 16,
+    "line": "Basic",
+    "desc": "Needle + 16g, counter movement",
+    "image": "images/gearneedle.png"
+  },
+  {
+    "abbr": "MN",
+    "name": "Metal Needle",
+    "slug": "metal-needle",
+    "type": "Defense",
+    "gears": 12,
+    "line": "Basic",
+    "desc": "Metal tip, heavy & durable",
+    "image": "images/metal-needle.png"
+  },
+  {
+    "abbr": "UN",
+    "name": "Under Needle",
+    "slug": "under-needle",
+    "type": "Defense",
+    "gears": 12,
+    "line": "Unique",
+    "desc": "Low needle, grounded defense",
+    "image": "images/under-needle.png"
+  },
+  {
+    "abbr": "S",
+    "name": "Spike",
+    "slug": "spike",
+    "type": "Defense",
+    "gears": 12,
+    "line": "XGS",
+    "desc": "Sharp spike, stays put",
+    "image": "images/spike.png"
+  },
+  {
+    "abbr": "BS",
+    "name": "Bound Spike",
+    "slug": "bound-spike",
+    "type": "Defense",
+    "gears": 12,
+    "line": "Unique",
+    "desc": "Rubber spike, bounces back",
+    "image": "images/bound-spike.png"
+  },
+  {
+    "abbr": "B",
+    "name": "Ball",
+    "slug": "ball",
+    "type": "Stamina",
+    "gears": 12,
+    "line": "XGS",
+    "desc": "Smooth ball, great stamina",
+    "image": "images/ball.png"
+  },
+  {
+    "abbr": "O",
+    "name": "Orb",
+    "slug": "orb",
+    "type": "Stamina",
+    "gears": 12,
+    "line": "XGS",
+    "desc": "Rounded orb, free movement",
+    "image": "images/orb.png"
+  },
+  {
+    "abbr": "GB",
+    "name": "Gear Ball",
+    "slug": "gearball",
+    "type": "Stamina",
+    "gears": 16,
+    "line": "Basic",
+    "desc": "Ball + 16g, stamina + dash",
+    "image": "images/gearball.png"
+  },
+  {
+    "abbr": "DB",
+    "name": "Disk Ball",
+    "slug": "disc-ball",
+    "type": "Stamina",
+    "gears": 12,
+    "line": "Unique",
+    "desc": "Wide disk + ball, super stable",
+    "image": "images/disc-ball.png"
+  },
+  {
+    "abbr": "FB",
+    "name": "Free Ball",
+    "slug": "free-ball",
+    "type": "Stamina",
+    "gears": 12,
+    "line": "Unique",
+    "desc": "Spinning ball, least friction",
+    "image": "images/free-ball.png"
+  },
+  {
+    "abbr": "G",
+    "name": "Glide",
+    "slug": "glide",
+    "type": "Stamina",
+    "gears": 16,
+    "line": "Unique",
+    "desc": "POM ball + anti-tilt wings",
+    "image": "images/glide.png"
+  },
+  {
+    "abbr": "E",
+    "name": "Elevate",
+    "slug": "elevate",
+    "type": "Stamina",
+    "gears": 12,
+    "line": "Basic",
+    "desc": "Raised base, high contact angle",
+    "image": "images/elevate.png"
+  },
+  {
+    "abbr": "T",
+    "name": "Taper",
+    "slug": "taper",
+    "type": "Balance",
+    "gears": 12,
+    "line": "XGS",
+    "desc": "Cone tip, tilts or settles",
+    "image": "images/taper.png"
+  },
+  {
+    "abbr": "HT",
+    "name": "High Taper",
+    "slug": "hightaper",
+    "type": "Balance",
+    "gears": 12,
+    "line": "Basic",
+    "desc": "Tall taper, more movement",
+    "image": "images/hightaper.png"
+  },
+  {
+    "abbr": "P",
+    "name": "Point",
+    "slug": "point",
+    "type": "Balance",
+    "gears": 12,
+    "line": "XGS",
+    "desc": "Sharp point, versatile, top tier",
+    "image": "images/point.png"
+  },
+  {
+    "abbr": "GP",
+    "name": "Gear Point",
+    "slug": "gearpoint",
+    "type": "Balance",
+    "gears": 16,
+    "line": "Basic",
+    "desc": "Point + 16g, balance + dash",
+    "image": "images/gearpoint.png"
+  },
+  {
+    "abbr": "TP",
+    "name": "Trans Point",
+    "slug": "trans-point",
+    "type": "Balance",
+    "gears": 12,
+    "line": "Basic",
+    "desc": "Transforming point, shifts mid-battle",
+    "image": "images/trans-point.png"
+  },
+  {
+    "abbr": "H",
+    "name": "Hexa",
+    "slug": "hexa",
+    "type": "Balance",
+    "gears": 16,
+    "line": "Unique",
+    "desc": "Hex shape, aggressive balance",
+    "image": "images/hexa.png"
+  },
+  {
+    "abbr": "U",
+    "name": "Unite",
+    "slug": "unite",
+    "type": "Balance",
+    "gears": 12,
+    "line": "Basic",
+    "desc": "Multi-mode, versatile",
+    "image": "images/unite.png"
+  },
+  {
+    "abbr": "C",
+    "name": "Cyclone",
+    "slug": "cyclone",
+    "type": "Balance",
+    "gears": 12,
+    "line": "Basic",
+    "desc": "Spiral movement pattern",
+    "image": "images/cyclone.png"
+  },
+  {
+    "abbr": "L",
+    "name": "Level",
+    "slug": "level",
+    "type": "Balance",
+    "gears": 12,
+    "line": "Unique",
+    "desc": "Flat + raised edges, stable",
+    "image": "images/level.png"
+  },
+  {
+    "abbr": "D",
+    "name": "Dot",
+    "slug": "dot",
+    "type": "Balance",
+    "gears": 12,
+    "line": "Basic",
+    "desc": "Tiny contact, minimal friction",
+    "image": "images/dot.png"
+  },
+  {
+    "abbr": "Q",
+    "name": "Quake",
+    "slug": "quake",
+    "type": "Balance",
+    "gears": 12,
+    "line": "Basic",
+    "desc": "Shaking movement pattern",
+    "image": "images/quake.png"
+  }
+]
